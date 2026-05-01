@@ -1,13 +1,31 @@
 .venv/
 __pycache__/
 *.pyc
+.DS_Store
 dev-ignore/
 report.md
 eval_bundle/
+home/
+checkpoints/
+
+# Archives and backups
+*.tar.gz
+*.tar
+*.zip
+
+# Model weights and binary checkpoints
+*.pt
+*.pth
+*.safetensors
+*.bin
+
+# Runtime logs
+runs/*.log
 
 # Secrets
 .env
 
 # Local setup
 CLAUDE.md
+.claude/
 wandb/
